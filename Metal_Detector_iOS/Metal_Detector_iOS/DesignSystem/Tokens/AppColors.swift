@@ -131,4 +131,40 @@ enum AppColors {
     static let sliderActiveTrack = brandBlue
     static let sliderInactiveTrack = Color.adaptive(light: 0xC9D3E3, dark: 0x3A4C64)
     static let controlThumb = Color(hex: 0xFFFFFF)
+
+    // MARK: - Home Instrument Icon Tiles & Pro Pill
+    static let detectorIconBg = Color.adaptive(light: 0xDCEAFF, dark: 0x1B2E4B)
+    static let detectorIconFg = Color.adaptive(light: 0x1677FF, dark: 0x6DA5FF)
+    static let magnetIconBg = Color.adaptive(light: 0xECE7FF, dark: 0x272447)
+    static let magnetIconFg = Color.adaptive(light: 0x6D4AFF, dark: 0x9B87FF)
+    static let compassIconBg = Color.adaptive(light: 0xDCF3F7, dark: 0x153441)
+    static let compassIconFg = Color.adaptive(light: 0x0891B2, dark: 0x22D3EE)
+    static let coinIconBg = Color.adaptive(light: 0xF6EDD6, dark: 0x342E1B)
+    static let coinIconFg = Color.adaptive(light: 0xA16207, dark: 0xFACC15)
+    static let stoneIconBg = Color.adaptive(light: 0xF8E4D8, dark: 0x36241D)
+    static let stoneIconFg = Color.adaptive(light: 0xC2410C, dark: 0xFB923C)
+    static let guideIconBg = Color.adaptive(light: 0xDCF3E7, dark: 0x14342B)
+    static let guideIconFg = Color.adaptive(light: 0x15803D, dark: 0x22C55E)
+
+    static let proBadgeBg = Color.adaptive(light: 0xF5EBD0, dark: 0x2D2819)
+    static let proBadgeFg = Color.adaptive(light: 0x9A6B00, dark: 0xF5C418)
+
+    // MARK: - Recent Activity Solid Badges
+    static let activityDetectorBg = Color(hex: 0x1677FF)
+    static let activityCoinBg = Color(hex: 0xB4730A)
+    static let activityCompassBg = Color(hex: 0x0891B2)
+    static let activityStoneBg = Color(hex: 0xC2410C)
+
+    // MARK: - Live Detector Gauge Muted Tracks
+    static let gaugeMutedLow = Color.adaptive(light: 0xD7F3E3, dark: 0x173A2B)
+    static let gaugeMutedMedium = Color.adaptive(light: 0xF5EBD0, dark: 0x4A3F1A)
+    static let gaugeMutedHigh = Color.adaptive(light: 0xF8E4D8, dark: 0x55301B)
+    static let gaugeMutedPeak = Color.adaptive(light: 0xF4DCE0, dark: 0x52212B)
+
+    // MARK: - Metal Identifier & Compass Banners
+    static let infoBannerBg = Color.adaptive(light: 0xE8F1FE, dark: 0x111E33)
+    static let infoBannerBorder = Color.adaptive(light: 0xC6DDFC, dark: 0x1F3557)
+    static let interferenceBannerBg = Color.adaptive(light: 0xFDF0E7, dark: 0x261B16)
+    static let interferenceBannerBorder = Color.adaptive(light: 0xF7CEB2, dark: 0x573722)
+    static let compassNeedleSouth = Color.adaptive(light: 0x94A3B8, dark: 0x475569)
 }
